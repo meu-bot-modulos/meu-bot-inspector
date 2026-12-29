@@ -1,0 +1,49 @@
+{
+  "produto": "meu-bot-inspector",
+  "modulos": [
+    {
+      "id": "inspector",
+      "rotulo": "Inspector",
+      "descricao": "A interface oficial do MCP Inspector dentro do meu-bot, já conectada ao controle externo (MCP) dele: veja as ferramentas e chame uma a uma, sem montar um cliente. A página já vem no app; este módulo é o que põe a linha Inspector em Páginas.",
+      "versao": "0.1.0",
+      "pasta": "inspector",
+      "instalar": "instalar.sh",
+      "desinstalar": "desinstalar.sh",
+      "categoria": "Controle externo (MCP)",
+      "guia": {
+        "paraQue": "Ver e testar o que o controle externo (MCP) do meu-bot oferece. Com este módulo ligado, a linha Inspector aparece em Páginas, na lateral: ela abre a interface oficial do MCP Inspector, já conectada ao app, com a lista das ferramentas e um formulário para chamar cada uma.",
+        "cuidados": [
+          "Só vale para quem tem o Controle externo (MCP) na conta: o adicional, ou o plano Pro. Sem ele o módulo liga, mas a linha Inspector não aparece.",
+          "A interface roda no seu computador, pelo npx. Na primeira vez ela baixa o pacote do MCP Inspector, e isso pode levar alguns minutos.",
+          "O que você chama pelo Inspector acontece de verdade no app: uma ferramenta que envia mensagem envia mesmo.",
+          "Desligar ou remover o módulo encerra a interface e tira a linha de Páginas."
+        ],
+        "texto": [
+          "Ligue o módulo (instalar já o deixa ligado).",
+          "Na lateral do meu-bot, em Páginas, clique em Inspector.",
+          "Espere a interface subir: ela já abre conectada ao controle externo do app.",
+          "Escolha uma ferramenta na lista, preencha os campos e rode."
+        ]
+      },
+      "passos": [
+        {
+          "id": "ligar",
+          "titulo": "Ligue o módulo",
+          "texto": "O instalador não põe nada na máquina: ligar só diz ao meu-bot que a página Inspector vale aqui.",
+          "conclui": "ligado"
+        },
+        {
+          "id": "abrir",
+          "titulo": "Abra o Inspector",
+          "texto": "Na lateral, em Páginas, clique em Inspector. Se a linha não aparece, confira se a sua conta tem o Controle externo (MCP): o cartão dele, em Módulos › Adicionais, diz.",
+          "conclui": "manual"
+        }
+      ],
+      "requisitos": [
+        "O Controle externo (MCP) na sua conta: o adicional, ou o plano Pro",
+        "meu-bot no Mac (no Windows a página Inspector ainda não existe)",
+        "Node.js 22.19 ou mais novo no seu computador, com o npx"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "meu-bot-inspector",
+  "version": "0.1.0",
+  "description": "Inspector do meu-bot: a página do MCP Inspector, conectada ao controle externo do app.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
