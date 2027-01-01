@@ -1,5 +1,7 @@
 # meu-bot-inspector
 
+[![MBP 1](https://img.shields.io/badge/MBP-1-2f6feb)](https://github.com/meu-bot-modulos/meu-bot-protocol)
+
 O módulo **Inspector** do [meu-bot](https://agentesgrok.com), num repositório só dele, para entrar no app pelo link:
 página **Módulos › Meus módulos › Importar pelo link**.
 
